@@ -9,156 +9,198 @@
    "id": "bis",
    "titre": "Version rédigée (style administratif)",
    "fichier": "lecture/bis.json"
+  },
+  {
+   "id": "ter",
+   "titre": "Version facile à lire (FALC)",
+   "fichier": "lecture/ter.json"
   }
  ],
  "modules": {
   "20-00 Livre - Préface et introduction": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-01 Livre - Le contexte international et la cyber-guerre": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-02 Livre - Les plans nationaux - investir, se doter de capacités, tenir dans la durée": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-03 Livre - La menace - qui attaque, pourquoi, par où": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-04 Livre - Le droit européen - NIS 2, CRA, RGPD, AI Act et les autres": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-05 Livre - Le socle national - ANSSI, PSSIE, RGS, homologation, OIV": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-06 Livre - Le Référentiel Cyber France (ReCyF) - NIS 2 en mesures concrètes": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-07 Livre - Interopérer, inclure, sobriété - RGI, RGAA, RGESN": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-08 Livre - Souveraineté et lois extraterritoriales": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-09 Livre - Gouvernance - qui décide, qui répond": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-10 Livre - La dette technologique": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-11 Livre - Les principes d'architecture": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-12 Livre - Le réseau - sites, WAN, segmentation, sortie internet": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-13 Livre - Interconnexion et exposition des services": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-14 Livre - Télétravail et accès distants": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-15 Livre - Identités, annuaires et accès privilégiés": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-16 Livre - Datacenters, virtualisation et stockage": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-17 Livre - Cloud public, privé, hybride et SecNumCloud": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-18 Livre - Le poste de travail et les mobiles": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-19 Livre - La chaîne logicielle - développer et déployer en sécurité": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-20 Livre - La donnée - gouvernance, big data, lac de données": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-21 Livre - Les systèmes particuliers - mainframe, bâtiments, téléphonie, classifié, post-quantique": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-22 Livre - Acheter - marchés publics et offre souveraine": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-23 Livre - Intégrer progressivement l'IA dans les outils des agents": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-24 Livre - Shadow IT et shadow IA": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-25 Livre - L'IA pour la sécurité et comme vecteur d'attaque": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-26 Livre - Journalisation, supervision et SOC": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-27 Livre - Incident, crise cyber et notification": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-28 Livre - Continuité - PCA, PCI et PRA": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-29 Livre - La sauvegarde - politiques et technologies": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-30 Livre - Maintenir en conditions de sécurité (MCS)": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-31 Livre - Sensibiliser tous les agents": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-32 Livre - Former et accompagner les agents à l'IA": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-33 Livre - Les filières et les compétences": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-34 Livre - Trois parcours de bout en bout": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-35 Livre - Feuille de route type 2026-2030": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ],
   "20-36 Livre - Annexes, sigles et méthode": [
    "standard",
-   "bis"
+   "bis",
+   "ter"
   ]
  }
 }

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'v67-lecture-zoom';
+const CACHE_NAME = 'v68-livre-rev160';
 const ASSETS = [
   'index.html',
   'catalogue.json',
