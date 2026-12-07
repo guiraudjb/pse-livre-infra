@@ -4,19 +4,25 @@
    "fichier": "source/20-00.pdf",
    "titre": "Préface et introduction (pages 4 à 7 du livre)",
    "pages": 4,
-   "taille": 2122443
+   "taille": 2233907
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-01 Livre - Le contexte international et la cyber-guerre": [
@@ -24,19 +30,25 @@
    "fichier": "source/20-01.pdf",
    "titre": "Le contexte international et la cyber-guerre (pages 9 à 13 du livre)",
    "pages": 5,
-   "taille": 2887448
+   "taille": 3026646
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-02 Livre - Les plans nationaux - investir, se doter de capacités, tenir dans la durée": [
@@ -44,19 +56,25 @@
    "fichier": "source/20-02.pdf",
    "titre": "Les plans nationaux : investir, se doter de capacités, tenir dans la durée (pages 14 à 19 du livre)",
    "pages": 6,
-   "taille": 3243067
+   "taille": 3410160
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-03 Livre - La menace - qui attaque, pourquoi, par où": [
@@ -64,19 +82,25 @@
    "fichier": "source/20-03.pdf",
    "titre": "La menace : qui attaque, pourquoi, par où (pages 20 à 28 du livre)",
    "pages": 9,
-   "taille": 4801120
+   "taille": 5051782
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-04 Livre - Le droit européen - NIS 2, CRA, RGPD, AI Act et les autres": [
@@ -84,19 +108,25 @@
    "fichier": "source/20-04.pdf",
    "titre": "Le droit européen : NIS 2, CRA, RGPD, AI Act et les autres (pages 29 à 37 du livre)",
    "pages": 9,
-   "taille": 4852232
+   "taille": 5102853
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-05 Livre - Le socle national - ANSSI, PSSIE, RGS, homologation, OIV": [
@@ -104,19 +134,25 @@
    "fichier": "source/20-05.pdf",
    "titre": "Le socle national : ANSSI, PSSIE, RGS, homologation, OIV (pages 38 à 44 du livre)",
    "pages": 7,
-   "taille": 3778797
+   "taille": 3973701
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-06 Livre - Le Référentiel Cyber France (ReCyF) - NIS 2 en mesures concrètes": [
@@ -124,19 +160,25 @@
    "fichier": "source/20-06.pdf",
    "titre": "Le Référentiel Cyber France (ReCyF) : NIS 2 en mesures concrètes (pages 45 à 48 du livre)",
    "pages": 4,
-   "taille": 2348073
+   "taille": 2459383
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-07 Livre - Interopérer, inclure, sobriété - RGI, RGAA, RGESN": [
@@ -144,19 +186,25 @@
    "fichier": "source/20-07.pdf",
    "titre": "Interopérer, inclure, sobriété : RGI, RGAA, RGESN (pages 49 à 53 du livre)",
    "pages": 5,
-   "taille": 2781652
+   "taille": 2920843
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-08 Livre - Souveraineté et lois extraterritoriales": [
@@ -164,19 +212,25 @@
    "fichier": "source/20-08.pdf",
    "titre": "Souveraineté et lois extraterritoriales (pages 54 à 58 du livre)",
    "pages": 5,
-   "taille": 2648992
+   "taille": 2788224
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-09 Livre - Gouvernance - qui décide, qui répond": [
@@ -184,19 +238,25 @@
    "fichier": "source/20-09.pdf",
    "titre": "Gouvernance : qui décide, qui répond (pages 59 à 66 du livre)",
    "pages": 8,
-   "taille": 4329143
+   "taille": 4551705
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-10 Livre - La dette technologique": [
@@ -204,19 +264,25 @@
    "fichier": "source/20-10.pdf",
    "titre": "La dette technologique (pages 67 à 70 du livre)",
    "pages": 4,
-   "taille": 2308741
+   "taille": 2419981
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-11 Livre - Les principes d'architecture": [
@@ -224,19 +290,25 @@
    "fichier": "source/20-11.pdf",
    "titre": "Les principes d'architecture (pages 72 à 76 du livre)",
    "pages": 5,
-   "taille": 2869451
+   "taille": 3008583
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-12 Livre - Le réseau - sites, WAN, segmentation, sortie internet": [
@@ -244,19 +316,25 @@
    "fichier": "source/20-12.pdf",
    "titre": "Le réseau : sites, WAN, segmentation, sortie internet (pages 77 à 88 du livre)",
    "pages": 12,
-   "taille": 6488536
+   "taille": 6822563
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-13 Livre - Interconnexion et exposition des services": [
@@ -264,19 +342,25 @@
    "fichier": "source/20-13.pdf",
    "titre": "Interconnexion et exposition des services (pages 89 à 98 du livre)",
    "pages": 10,
-   "taille": 5446904
+   "taille": 5730609
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-14 Livre - Télétravail et accès distants": [
@@ -284,19 +368,25 @@
    "fichier": "source/20-14.pdf",
    "titre": "Télétravail et accès distants (pages 99 à 103 du livre)",
    "pages": 5,
-   "taille": 2717271
+   "taille": 2856371
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-15 Livre - Identités, annuaires et accès privilégiés": [
@@ -304,19 +394,25 @@
    "fichier": "source/20-15.pdf",
    "titre": "Identités, annuaires et accès privilégiés (pages 104 à 111 du livre)",
    "pages": 8,
-   "taille": 4477008
+   "taille": 4699649
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-16 Livre - Datacenters, virtualisation et stockage": [
@@ -324,19 +420,25 @@
    "fichier": "source/20-16.pdf",
    "titre": "Datacenters, virtualisation et stockage (pages 112 à 118 du livre)",
    "pages": 7,
-   "taille": 4275754
+   "taille": 4470610
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-17 Livre - Cloud public, privé, hybride et SecNumCloud": [
@@ -344,19 +446,25 @@
    "fichier": "source/20-17.pdf",
    "titre": "Cloud public, privé, hybride et SecNumCloud (pages 119 à 124 du livre)",
    "pages": 6,
-   "taille": 3254835
+   "taille": 3421831
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-18 Livre - Le poste de travail et les mobiles": [
@@ -364,19 +472,25 @@
    "fichier": "source/20-18.pdf",
    "titre": "Le poste de travail et les mobiles (pages 125 à 134 du livre)",
    "pages": 10,
-   "taille": 5374099
+   "taille": 5681255
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-19 Livre - La chaîne logicielle - développer et déployer en sécurité": [
@@ -384,19 +498,25 @@
    "fichier": "source/20-19.pdf",
    "titre": "La chaîne logicielle : développer et déployer en sécurité (pages 135 à 139 du livre)",
    "pages": 5,
-   "taille": 2749634
+   "taille": 2911747
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-20 Livre - La donnée - gouvernance, big data, lac de données": [
@@ -404,19 +524,25 @@
    "fichier": "source/20-20.pdf",
    "titre": "La donnée : gouvernance, big data, lac de données (pages 140 à 146 du livre)",
    "pages": 7,
-   "taille": 3991714
+   "taille": 4186503
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-21 Livre - Les systèmes particuliers - mainframe, bâtiments, téléphonie, classifié, post-quantique": [
@@ -424,19 +550,25 @@
    "fichier": "source/20-21.pdf",
    "titre": "Les systèmes particuliers : mainframe, bâtiments, téléphonie, classifié, post-quantique (pages 147 à 153 du livre)",
    "pages": 7,
-   "taille": 3913281
+   "taille": 4108072
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-22 Livre - Acheter - marchés publics et offre souveraine": [
@@ -444,299 +576,389 @@
    "fichier": "source/20-22.pdf",
    "titre": "Acheter : marchés publics et offre souveraine (pages 154 à 160 du livre)",
    "pages": 7,
-   "taille": 3923741
+   "taille": 4118537
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-23 Livre - Intégrer progressivement l'IA dans les outils des agents": [
   {
    "fichier": "source/20-23.pdf",
-   "titre": "Intégrer progressivement l'IA dans les outils des agents (pages 161 à 163 du livre)",
-   "pages": 3,
-   "taille": 1644100
+   "titre": "Intégrer progressivement l'IA dans les outils des agents (pages 161 à 174 du livre)",
+   "pages": 14,
+   "taille": 7944109
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-24 Livre - Shadow IT et shadow IA": [
   {
    "fichier": "source/20-24.pdf",
-   "titre": "Shadow IT et shadow IA (pages 164 à 165 du livre)",
-   "pages": 2,
-   "taille": 1200196
+   "titre": "Shadow IT et shadow IA (pages 175 à 177 du livre)",
+   "pages": 3,
+   "taille": 1795642
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-25 Livre - L'IA pour la sécurité et comme vecteur d'attaque": [
   {
    "fichier": "source/20-25.pdf",
-   "titre": "L'IA pour la sécurité et comme vecteur d'attaque (pages 167 à 170 du livre)",
-   "pages": 4,
-   "taille": 2244145
+   "titre": "L'IA pour la sécurité et comme vecteur d'attaque (pages 179 à 183 du livre)",
+   "pages": 5,
+   "taille": 2899989
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-26 Livre - Journalisation, supervision et SOC": [
   {
    "fichier": "source/20-26.pdf",
-   "titre": "Journalisation, supervision et SOC (pages 171 à 176 du livre)",
+   "titre": "Journalisation, supervision et SOC (pages 184 à 189 du livre)",
    "pages": 6,
-   "taille": 3295225
+   "taille": 3465418
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-27 Livre - Incident, crise cyber et notification": [
   {
    "fichier": "source/20-27.pdf",
-   "titre": "Incident, crise cyber et notification (pages 177 à 181 du livre)",
+   "titre": "Incident, crise cyber et notification (pages 190 à 194 du livre)",
    "pages": 5,
-   "taille": 2819851
+   "taille": 2958965
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-28 Livre - Continuité - PCA, PCI et PRA": [
   {
    "fichier": "source/20-28.pdf",
-   "titre": "Continuité : PCA, PCI et PRA (pages 182 à 187 du livre)",
+   "titre": "Continuité : PCA, PCI et PRA (pages 195 à 200 du livre)",
    "pages": 6,
-   "taille": 3294083
+   "taille": 3461056
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-29 Livre - La sauvegarde - politiques et technologies": [
   {
    "fichier": "source/20-29.pdf",
-   "titre": "La sauvegarde : politiques et technologies (pages 188 à 191 du livre)",
+   "titre": "La sauvegarde : politiques et technologies (pages 201 à 204 du livre)",
    "pages": 4,
-   "taille": 2329515
+   "taille": 2440808
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-30 Livre - Maintenir en conditions de sécurité (MCS)": [
   {
    "fichier": "source/20-30.pdf",
-   "titre": "Maintenir en conditions de sécurité (MCS) (pages 192 à 194 du livre)",
+   "titre": "Maintenir en conditions de sécurité (MCS) (pages 205 à 207 du livre)",
    "pages": 3,
-   "taille": 1722847
+   "taille": 1806291
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-31 Livre - Sensibiliser tous les agents": [
   {
    "fichier": "source/20-31.pdf",
-   "titre": "Sensibiliser tous les agents (pages 196 à 198 du livre)",
+   "titre": "Sensibiliser tous les agents (pages 209 à 211 du livre)",
    "pages": 3,
-   "taille": 1791527
+   "taille": 1874979
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-32 Livre - Former et accompagner les agents à l'IA": [
   {
    "fichier": "source/20-32.pdf",
-   "titre": "Former et accompagner les agents à l'IA (pages 199 à 201 du livre)",
+   "titre": "Former et accompagner les agents à l'IA (pages 212 à 214 du livre)",
    "pages": 3,
-   "taille": 1707199
+   "taille": 1790679
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-33 Livre - Les filières et les compétences": [
   {
    "fichier": "source/20-33.pdf",
-   "titre": "Les filières et les compétences (pages 202 à 204 du livre)",
+   "titre": "Les filières et les compétences (pages 215 à 217 du livre)",
    "pages": 3,
-   "taille": 1773217
+   "taille": 1856681
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-34 Livre - Trois parcours de bout en bout": [
   {
    "fichier": "source/20-34.pdf",
-   "titre": "Trois parcours de bout en bout (pages 206 à 207 du livre)",
+   "titre": "Trois parcours de bout en bout (pages 219 à 220 du livre)",
    "pages": 2,
-   "taille": 1343728
+   "taille": 1399364
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-35 Livre - Feuille de route type 2026-2030": [
   {
    "fichier": "source/20-35.pdf",
-   "titre": "Feuille de route type 2026-2030 (pages 208 à 209 du livre)",
+   "titre": "Feuille de route type 2026-2030 (pages 221 à 222 du livre)",
    "pages": 2,
-   "taille": 1283317
+   "taille": 1338941
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ],
  "20-36 Livre - Annexes, sigles et méthode": [
   {
    "fichier": "source/20-36.pdf",
-   "titre": "Annexes, sigles et méthode (pages 210 à 219 du livre)",
-   "pages": 10,
-   "taille": 4651756
+   "titre": "Annexes, sigles et méthode (pages 223 à 231 du livre)",
+   "pages": 9,
+   "taille": 4884496
   },
   {
    "fichier": "source/livre-complet.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (livre complet)",
-   "pages": 220,
-   "taille": 13127638
+   "pages": 232,
+   "taille": 13667540
   },
   {
    "fichier": "source/livre-complet-version-redigee.pdf",
    "titre": "Infrastructure informatique d'une grande organisation publique (version rédigée, style administratif)",
-   "pages": 258,
-   "taille": 13180744
+   "pages": 270,
+   "taille": 13560954
+  },
+  {
+   "fichier": "source/livre-complet-version-facile-a-lire.pdf",
+   "titre": "Infrastructure informatique d'une grande organisation publique (version facile à lire et à comprendre, FALC)",
+   "pages": 740,
+   "taille": 19954920
   }
  ]
 }
