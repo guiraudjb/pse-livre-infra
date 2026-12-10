@@ -1,4 +1,4 @@
-const CACHE_NAME = 'v68-livre-rev160';
+const CACHE_NAME = 'v68-journal';
 const ASSETS = [
   'index.html',
   'catalogue.json',

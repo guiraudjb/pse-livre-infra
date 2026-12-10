@@ -1,0 +1,191 @@
+{
+ "depot": "pse-livre-infra",
+ "genere": "2026-12-10",
+ "modules": [
+  {
+   "m": "20-00 Livre - Préface et introduction",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-01 Livre - Le contexte international et la cyber-guerre",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-02 Livre - Les plans nationaux - investir, se doter de capacités, tenir dans la durée",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-03 Livre - La menace - qui attaque, pourquoi, par où",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-04 Livre - Le droit européen - NIS 2, CRA, RGPD, AI Act et les autres",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-05 Livre - Le socle national - ANSSI, PSSIE, RGS, homologation, OIV",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-06 Livre - Le Référentiel Cyber France (ReCyF) - NIS 2 en mesures concrètes",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-07 Livre - Interopérer, inclure, sobriété - RGI, RGAA, RGESN",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-08 Livre - Souveraineté et lois extraterritoriales",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-09 Livre - Gouvernance - qui décide, qui répond",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-10 Livre - La dette technologique",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-11 Livre - Les principes d'architecture",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-12 Livre - Le réseau - sites, WAN, segmentation, sortie internet",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-13 Livre - Interconnexion et exposition des services",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-14 Livre - Télétravail et accès distants",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-15 Livre - Identités, annuaires et accès privilégiés",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-16 Livre - Datacenters, virtualisation et stockage",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-17 Livre - Cloud public, privé, hybride et SecNumCloud",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-18 Livre - Le poste de travail et les mobiles",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-19 Livre - La chaîne logicielle - développer et déployer en sécurité",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-20 Livre - La donnée - gouvernance, big data, lac de données",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-21 Livre - Les systèmes particuliers - mainframe, bâtiments, téléphonie, classifié, post-quantique",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-22 Livre - Acheter - marchés publics et offre souveraine",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-23 Livre - Intégrer progressivement l'IA dans les outils des agents",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-24 Livre - Shadow IT et shadow IA",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-25 Livre - L'IA pour la sécurité et comme vecteur d'attaque",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-26 Livre - Journalisation, supervision et SOC",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-27 Livre - Incident, crise cyber et notification",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-28 Livre - Continuité - PCA, PCI et PRA",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-29 Livre - La sauvegarde - politiques et technologies",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-30 Livre - Maintenir en conditions de sécurité (MCS)",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-31 Livre - Sensibiliser tous les agents",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-32 Livre - Former et accompagner les agents à l'IA",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-33 Livre - Les filières et les compétences",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-34 Livre - Trois parcours de bout en bout",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-35 Livre - Feuille de route type 2026-2030",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  },
+  {
+   "m": "20-36 Livre - Annexes, sigles et méthode",
+   "ajout": "2026-11-13",
+   "maj": "2026-11-13"
+  }
+ ]
+}
